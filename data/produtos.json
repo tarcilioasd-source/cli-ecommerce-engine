@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "SKU-01",
+    "nome": "Teclado Mecanico",
+    "preco": 249.9,
+    "quantidade_estoque": 12
+  },
+  {
+    "sku": "SKU-02",
+    "nome": "Mouse Sem Fio",
+    "preco": 129.0,
+    "quantidade_estoque": 20
+  }
+]
