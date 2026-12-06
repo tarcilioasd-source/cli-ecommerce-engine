@@ -10,5 +10,11 @@
     "nome": "Mouse Sem Fio",
     "preco": 129.0,
     "quantidade_estoque": 20
+  },
+  {
+    "sku": "1",
+    "nome": "Fone sem fio",
+    "preco": 200.0,
+    "quantidade_estoque": 10
   }
 ]
