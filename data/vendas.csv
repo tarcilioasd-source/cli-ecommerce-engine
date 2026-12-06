@@ -1,0 +1,2 @@
+timestamp,id_pedido,cliente_id,cliente_nome,destino,distancia_km,rota,subtotal,desconto,frete,total,status
+2026-12-06T19:29:56,PED-0001,CLI-01,Ana Silva,CWB,410,SP -> CWB,499.8,49.98,117.5,567.32,PROCESSADO
